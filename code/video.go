@@ -6,8 +6,8 @@ import (
 	"log"
 )
 
-func IsNotH265(reportPath, root string)  {
+func IsNotH265(reportPath, root string) {
 	result := video.AnalyzeVideo(root)
-	util.GenerateMarkdownTable(result,reportPath)
+	util.GenerateMarkdownTable(result, reportPath)
 	log.Println("Markdown table generated successfully.")
 }

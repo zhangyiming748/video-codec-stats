@@ -7,7 +7,7 @@ import (
 	"github.com/zhangyiming748/finder"
 )
 
-func AnalyzeVideo(root string)map[string]int {
+func AnalyzeVideo(root string) map[string]int {
 	folders := finder.FindAllFolders(root)
 	m := make(map[string]int, 0)
 	for i, folder := range folders {
