@@ -7,7 +7,7 @@ import (
 	"github.com/zhangyiming748/finder"
 )
 
-func AnalyzeVideo(root string) {
+func AnalyzeVideo(root string)map[string]int {
 	folders := finder.FindAllFolders(root)
 	m := make(map[string]int, 0)
 	for i, folder := range folders {
@@ -29,4 +29,5 @@ func AnalyzeVideo(root string) {
 		m[folder] = negative
 		log.Printf("文件夹 %s 中,HEVC 视频数量为 %d,非 HEVC 视频数量为 %d\n", folder, positive, negative)
 	}
+	return m
 }
